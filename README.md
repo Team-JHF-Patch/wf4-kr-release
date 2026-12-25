@@ -31,10 +31,10 @@
 
 | 항목 | 내용 |
 | --- | --- |
-| 버전 (공개 베타) | `20261225-v6-beta-release` ([ZIP 다운로드](https://github.com/Team-JHF-Patch/wf4-kr-release/releases/download/20261225-v6-beta-release/wf4-korean-patch-20261225-v6-beta-release.zip)) |
-| 배포 파일 | `wf4-korean-patch-20261225-v6-beta-release.zip` |
-| 파일 크기 | `54,969,136` bytes |
-| SHA-256 | `D95AEE37E2C94BC308BDDBDE31525A310AB7F72D26ECB46751017D79510F6429` |
+| 버전 (공개 베타) | `20261225-v7-beta-release` ([ZIP 다운로드](https://github.com/Team-JHF-Patch/wf4-kr-release/releases/download/20261225-v7-beta-release/wf4-korean-patch-20261225-v7-beta-release.zip)) |
+| 배포 파일 | `wf4-korean-patch-20261225-v7-beta-release.zip` |
+| 파일 크기 | `38,157,446` bytes |
+| SHA-256 | `BC1F2BAADC566CA6973560C04EEE67D1D8A79B20F5F64013CD39EFD3E3D0797F` |
 | 체크섬 파일 | [`SHA256SUMS.txt`](SHA256SUMS.txt) |
 | 주요 변경사항 | [`RELEASE_NOTES.md`](RELEASE_NOTES.md) |
 
@@ -42,7 +42,7 @@
 
 ## 사용 방법
 
-1. `wf4-korean-patch-20261225-v6-beta-release.zip`을 다운로드합니다.
+1. `wf4-korean-patch-20261225-v7-beta-release.zip`을 다운로드합니다.
 2. 원하는 위치에 압축을 풉니다.
 3. `Wind Fantasy 4 Korean Patch Launcher.exe`를 실행합니다.
 4. `Wind4.exe`가 있는 게임 폴더를 선택하고 `패치 적용`을 실행합니다.

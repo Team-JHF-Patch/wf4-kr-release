@@ -1,6 +1,6 @@
 # 서드파티 구성요소 및 권리 고지
 
-이 파일은 공개 배포본(20261225-v6-beta-release)에 포함되거나 패키지 내 패치 자산 생성에 사용된 서드파티 구성요소를 고지합니다.
+이 파일은 공개 배포 패키지에 포함되거나 패키지 내 패치 자산 생성에 사용된 서드파티 구성요소를 고지합니다.
 
 이 배포물은 사용자가 보유한 정식 게임 설치본에 적용하는 비공식 한국어 패치입니다. 차이 패치 데이터만 배포하며 `Wind4.exe`, 완전한 원본 게임 파일, 완전한 패치 게임 파일을 포함하지 않습니다.
 
@@ -8,20 +8,20 @@
 
 ## 배포 패키지의 서드파티 구성요소
 
-### CPython 3.11.17
+### CPython 3.11.8
 - 라이선스: Python Software Foundation License
-- Upstream: https://www.python.org/
-- 전문: `licenses/CPython-3.11.17-LICENSE.txt`
+- Upstream: https://www.python.org/downloads/release/python-3118/
+- 전문: `licenses/CPython-3.11.8-LICENSE.txt`
 
-### PyInstaller 6.22.2
+### PyInstaller 6.20.0
 - 라이선스: GNU GPL v2 or later with the PyInstaller Bootloader Exception; the full upstream terms also identify separately licensed runtime hooks
 - Upstream: https://pyinstaller.org/
-- 전문: `licenses/PyInstaller-6.22.2-COPYING.txt`
+- 전문: `licenses/PyInstaller-6.20.0-COPYING.txt`
 
-### OpenSSL 3.5.9
+### OpenSSL 3.0.13
 - 라이선스: Apache License 2.0
 - Upstream: https://www.openssl.org/
-- 전문: `licenses/OpenSSL-3.5.9-LICENSE.txt`
+- 전문: `licenses/OpenSSL-3.0.13-LICENSE.txt`
 
 ### libffi
 - 라이선스: MIT-style license
@@ -39,55 +39,5 @@
 - 전문: `licenses/Pretendard-OFL-1.1-LICENSE.txt`
 
 Pretendard 폰트 파일 자체는 배포 패키지에 포함하지 않으며, 해당 폰트에서 생성한 게임용 한글 글리프 패치만 포함합니다.
-
-### NumPy 2.4.3
-- 라이선스: BSD 3-Clause License (포함된 OpenBLAS 등 서드파티 구성요소 라이선스 포함)
-- Upstream: https://numpy.org/
-- 전문: `licenses/NumPy-2.4.3-LICENSE.txt`
-
-### Pillow 12.3.0
-- 라이선스: MIT-CMU License
-- Upstream: https://python-pillow.org/
-- 전문: `licenses/Pillow-12.3.0-LICENSE.txt`
-
-### openpyxl 3.1.5
-- 라이선스: MIT License
-- Upstream: https://openpyxl.readthedocs.io/
-- 전문: `licenses/openpyxl-3.1.5-LICENCE.txt`
-
-### et_xmlfile 2.0.0
-- 라이선스: MIT License
-- Upstream: https://foss.heptapod.net/openpyxl/et_xmlfile
-- 전문: `licenses/et_xmlfile-2.0.0-LICENCE.txt`
-
-### PyYAML 6.0.3
-- 라이선스: MIT License
-- Upstream: https://pyyaml.org/
-- 전문: `licenses/PyYAML-6.0.3-LICENSE.txt`
-
-### psutil 7.2.2
-- 라이선스: BSD 3-Clause License
-- Upstream: https://github.com/giampaolo/psutil
-- 전문: `licenses/psutil-7.2.2-LICENSE.txt`
-
-### pywin32 311
-- 라이선스: Python Software Foundation License
-- Upstream: https://github.com/mhammond/pywin32
-- 전문: `licenses/pywin32-311-LICENSE.txt`
-
-### defusedxml 0.7.1
-- 라이선스: Python Software Foundation License
-- Upstream: https://github.com/tiran/defusedxml
-- 전문: `licenses/defusedxml-0.7.1-LICENSE.txt`
-
-### charset-normalizer 3.4.4
-- 라이선스: MIT License
-- Upstream: https://github.com/jawah/charset_normalizer
-- 전문: `licenses/charset-normalizer-3.4.4-LICENSE.txt`
-
-### typing_extensions 4.16.0
-- 라이선스: Python Software Foundation License 2.0
-- Upstream: https://github.com/python/typing_extensions
-- 전문: `licenses/typing_extensions-4.16.0-LICENSE.txt`
 
 원본 게임과 관련 자산의 권리는 Fun Yours Technology Co., Ltd. 등 각 원저작권자에게 있으며, 이 고지는 원저작물의 권리를 변경하거나 재배포 권한을 부여하지 않습니다.

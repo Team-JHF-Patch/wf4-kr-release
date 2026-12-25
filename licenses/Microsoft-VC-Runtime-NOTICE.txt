@@ -2,12 +2,10 @@ Microsoft Visual C++ Runtime redistributable notice
 
 The compiled Windows patch backend (_runtime/wf4_patch_cli.exe) bundles
 Microsoft Visual C++ Runtime and Universal CRT binaries required by the
-embedded Python runtime and native extensions:
+embedded Python runtime:
 
 - VCRUNTIME140.dll
-- VCRUNTIME140_1.dll
 - ucrtbase.dll
-- msvcp140 (bundled inside numpy.libs)
 
 These files are not open-source components. Redistribution is governed by
 Microsoft Visual Studio / Visual C++ Redistributable license terms.

@@ -19,26 +19,16 @@ Wind Fantasy 4 게임 본편, 실행 파일, 원본 리소스, 상표, 캐릭터
 
 ## 서드파티 구성요소
 
-현재 공개 배포본(`20261225-v6-beta-release`)의 컴파일된 패치 백엔드(`_runtime/wf4_patch_cli.exe`)와 게임용 한글 글리프 생성에 포함된 서드파티 구성요소(오픈소스 라이브러리 및 실행 런타임)는 다음과 같습니다.
+공개 배포 패키지에는 다음 서드파티 구성요소(오픈소스 라이브러리 및 실행 런타임)의 고지와 라이선스 전문이 함께 포함됩니다.
 
 | 구성요소 | 사용 범위 | 라이선스 또는 조건 | 전문 |
 | --- | --- | --- | --- |
-| CPython 3.11.17 | 내장 Python 런타임 | Python Software Foundation License | [`CPython-3.11.17-LICENSE.txt`](licenses/CPython-3.11.17-LICENSE.txt) |
-| PyInstaller 6.22.2 | Python 런타임 패키징과 bootloader | GNU GPL v2 이상 + PyInstaller Bootloader Exception (상세 조건은 전문 기준) | [`PyInstaller-6.22.2-COPYING.txt`](licenses/PyInstaller-6.22.2-COPYING.txt) |
-| OpenSSL 3.5.9 | 내장 Python 런타임의 암호화 라이브러리 | Apache License 2.0 | [`OpenSSL-3.5.9-LICENSE.txt`](licenses/OpenSSL-3.5.9-LICENSE.txt) |
+| CPython 3.11.8 | 내장 Python 런타임 | Python Software Foundation License | [`CPython-3.11.8-LICENSE.txt`](licenses/CPython-3.11.8-LICENSE.txt) |
+| PyInstaller 6.20.0 | Python 런타임 패키징과 bootloader | GNU GPL v2 이상 + PyInstaller Bootloader Exception (상세 조건은 전문 기준) | [`PyInstaller-6.20.0-COPYING.txt`](licenses/PyInstaller-6.20.0-COPYING.txt) |
+| OpenSSL 3.0.13 | 내장 Python 런타임의 암호화 라이브러리 | Apache License 2.0 | [`OpenSSL-3.0.13-LICENSE.txt`](licenses/OpenSSL-3.0.13-LICENSE.txt) |
 | libffi | 내장 Python 런타임 구성요소 | MIT 계열 라이선스 | [`libffi-LICENSE.txt`](licenses/libffi-LICENSE.txt) |
 | Microsoft Visual C++ Runtime | Windows 실행 런타임 | Microsoft 재배포 조건 (오픈소스 아님) | [`Microsoft-VC-Runtime-NOTICE.txt`](licenses/Microsoft-VC-Runtime-NOTICE.txt) |
 | Pretendard | 게임용 한국어 글리프 생성 | SIL Open Font License 1.1 | [`Pretendard-OFL-1.1-LICENSE.txt`](licenses/Pretendard-OFL-1.1-LICENSE.txt) |
-| NumPy 2.4.3 | 백엔드 번들 포함 패키지 | BSD 3-Clause 및 포함 서드파티 라이선스 | [`NumPy-2.4.3-LICENSE.txt`](licenses/NumPy-2.4.3-LICENSE.txt) |
-| Pillow 12.3.0 | 백엔드 번들 포함 패키지 | MIT-CMU License | [`Pillow-12.3.0-LICENSE.txt`](licenses/Pillow-12.3.0-LICENSE.txt) |
-| openpyxl 3.1.5 | 백엔드 번들 포함 패키지 | MIT License | [`openpyxl-3.1.5-LICENCE.txt`](licenses/openpyxl-3.1.5-LICENCE.txt) |
-| et_xmlfile 2.0.0 | 백엔드 번들 포함 패키지 | MIT License | [`et_xmlfile-2.0.0-LICENCE.txt`](licenses/et_xmlfile-2.0.0-LICENCE.txt) |
-| PyYAML 6.0.3 | 백엔드 번들 포함 패키지 | MIT License | [`PyYAML-6.0.3-LICENSE.txt`](licenses/PyYAML-6.0.3-LICENSE.txt) |
-| psutil 7.2.2 | 백엔드 번들 포함 패키지 | BSD 3-Clause License | [`psutil-7.2.2-LICENSE.txt`](licenses/psutil-7.2.2-LICENSE.txt) |
-| pywin32 311 | 백엔드 번들 포함 패키지 | Python Software Foundation License | [`pywin32-311-LICENSE.txt`](licenses/pywin32-311-LICENSE.txt) |
-| defusedxml 0.7.1 | 백엔드 번들 포함 패키지 | Python Software Foundation License | [`defusedxml-0.7.1-LICENSE.txt`](licenses/defusedxml-0.7.1-LICENSE.txt) |
-| charset-normalizer 3.4.4 | 백엔드 번들 포함 패키지 | MIT License | [`charset-normalizer-3.4.4-LICENSE.txt`](licenses/charset-normalizer-3.4.4-LICENSE.txt) |
-| typing_extensions 4.16.0 | 백엔드 번들 포함 패키지 | Python Software Foundation License 2.0 | [`typing_extensions-4.16.0-LICENSE.txt`](licenses/typing_extensions-4.16.0-LICENSE.txt) |
 
 각 구성요소의 배포처 주소와 상세 고지는 [`THIRD_PARTY_NOTICES.txt`](THIRD_PARTY_NOTICES.txt)에서 확인할 수 있습니다.
 
@@ -50,4 +40,4 @@ Pretendard의 SIL Open Font License 1.1은 Pretendard와 그 파생 폰트에만
 
 ## 버전별 적용 기준
 
-이미 발행된 `20261225-v6-beta-release` ZIP 파일은 동일 버전명으로 덮어쓰지 않고 유지하므로, 해당 바이너리의 실제 번들 구성요소를 반영한 정정 고지는 이 저장소의 [`THIRD_PARTY_NOTICES.txt`](THIRD_PARTY_NOTICES.txt)와 [`licenses/`](licenses/) 파일이 기준입니다.
+특정 배포 버전에 실제 적용되는 고지는 내려받은 배포 ZIP 안에 포함된 [`THIRD_PARTY_NOTICES.txt`](THIRD_PARTY_NOTICES.txt)와 [`licenses/`](licenses/) 파일이 기준입니다.
